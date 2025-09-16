@@ -1,0 +1,25 @@
+body{ 
+    margin:0px;
+    padding:0px;
+    /*background-color: antiquewhite(147, 233,223)
+    color:bisque(102, 14, 102);*/
+    text-align: center;text-anchor: middle;
+    background-image:url(https://media.istockphoto.com/id/1006024178/vector/business-and-education-ornament-seamless-pattern-vector-illustration.jpg?s=1024x1024&w=is&k=20&c=kmESGgtyL27oBAmxv6vFr7a_2OQxER9ez_5B5NTssC4=);  background-image: url(https://media.istockphoto.com/id/1006024178/vector/business-and-education-ornament-seamless-pattern-vector-illustration.jpg?s=1024x1024&w=is&k=20&c=kmESGgtyL27oBAmxv6vFr7a_2OQxER9ez_5B5NTssC4=);
+}
+h1{
+    font-size: 40px;
+}
+
+input{
+      width: 70px;
+      height: 50px;
+      font-size: 40px;
+      border-radius: 10px;
+      margin:10px;
+      background-color: white;
+      color: black;
+} 
+.btn:hover{
+    background-color: darkgreen;
+    cursor: pointer;
+}
